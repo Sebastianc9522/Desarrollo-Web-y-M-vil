@@ -1,0 +1,145 @@
+/* Estilos compartidos por todas las páginas de Craft & Beer (index, productos, eventos y soporte).
+   Lo que es propio de una sola página sigue en el <style> de ese HTML. */
+
+/* Paleta de colores extraída del boceto */
+
+:root {
+    --bg-principal: #FAECD9;       
+    --color-titulos: #E6A15C;      
+    --color-hero: #D78B2A;         
+    --color-prod1: #F1D08A;        
+    --color-prod3: #4B2E1C;        
+    --borde-general: #C18735;      
+    --texto-oscuro: #333333;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texto-oscuro);
+    border: 8px solid var(--borde-general); 
+    min-height: 100vh;
+    margin: 0;
+    padding: 10px;
+}
+
+/* Estilos de cabecera */
+
+.logo-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid var(--borde-general);
+    object-fit: cover;
+    background-color: var(--color-prod1); 
+}
+
+.barra-busqueda {
+    border: 2px solid var(--borde-general);
+    background-color: var(--bg-principal);
+}
+
+.barra-busqueda:focus {
+    border-color: var(--color-hero);
+    box-shadow: none;
+}
+
+/* Botones de Registro / Inicio de sesión */
+
+.btn-auth-outline {
+    border: 2px solid var(--borde-general);
+    background-color: transparent;
+    color: var(--texto-oscuro);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-auth-outline:hover {
+    background-color: var(--borde-general);
+    color: white;
+}
+
+.btn-auth-solid {
+    border: 2px solid var(--borde-general);
+    background-color: var(--color-titulos);
+    color: var(--texto-oscuro);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-auth-solid:hover {
+    background-color: var(--color-hero);
+    color: var(--texto-oscuro);
+    transform: scale(1.02);
+}
+
+/* Estilos para los Modales */
+
+.modal-content-custom {
+    border: 4px solid var(--borde-general);
+    background-color: var(--bg-principal);
+    border-radius: 8px;
+}
+
+.input-modal {
+    border: 2px solid var(--borde-general);
+    background-color: var(--bg-principal);
+}
+
+.input-modal:focus {
+    border-color: var(--color-hero);
+    box-shadow: none;
+}
+
+/* Barra divisoria gruesa */
+
+.divisor-principal {
+    border-top: 4px solid var(--borde-general);
+    margin: 20px 0;
+    opacity: 1;
+}
+
+/* Botones de navegación con animación arreglada */
+
+.nav-btn {
+    background-color: var(--bg-principal);
+    border: 2px solid var(--borde-general);
+    color: var(--texto-oscuro);
+    font-weight: 500;
+    transition: 0.3s; 
+}
+
+.nav-btn:hover {
+    transform: scale(1.02); 
+    color: var(--texto-oscuro); 
+    background-color: var(--bg-principal); 
+    border-color: var(--borde-general); 
+}
+
+.nav-btn.btn-activo {
+    background-color: var(--color-titulos);
+    font-weight: bold;
+}
+
+.nav-btn.btn-activo:hover {
+    background-color: var(--color-titulos); 
+    border-color: var(--borde-general);
+}
+
+/* Colores específicos de cada tarjeta */
+
+.tarjeta-prod1 { background-color: var(--color-prod1); }
+
+.tarjeta-prod2 { background-color: var(--color-hero); }
+
+.tarjeta-prod3 { 
+    background-color: var(--color-prod3); 
+    color: white !important; 
+}
+
+/* Footer */
+
+.footer-custom {
+    border-top: 4px solid var(--borde-general);
+    padding-top: 20px;
+    font-weight: 500;
+}

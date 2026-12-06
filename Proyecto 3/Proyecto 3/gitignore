@@ -1,0 +1,11 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bases de datos locales (usuarios, sesiones, pedidos y mensajes de soporte)
+*.db
+
+# Secretos locales: nunca se suben al repositorio
+variables.ps1
+.vault-token-gateway
